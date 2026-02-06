@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "title": "Demo de Traducciones"
+  },
+  "welcome": {
+    "greeting": "Hola, {{name}}!",
+    "subtitle": "Esta es una aplicaci\u00f3n de ejemplo que muestra c\u00f3mo usar traducciones en React con react-i18next.",
+    "currentLanguage": "Idioma actual: <strong>{{lang}}</strong>"
+  },
+  "features": {
+    "title": "Caracter\u00edsticas de i18next",
+    "basic": "Traducci\u00f3n de textos est\u00e1ticos",
+    "interpolation": "Interpolaci\u00f3n de variables",
+    "pluralization": "Pluralizaci\u00f3n autom\u00e1tica",
+    "detection": "Detecci\u00f3n del idioma del navegador",
+    "switching": "Cambio de idioma sin recargar",
+    "message_one": "Tienes {{count}} mensaje",
+    "message_other": "Tienes {{count}} mensajes",
+    "addMessage": "A\u00f1adir mensaje",
+    "removeMessage": "Quitar mensaje",
+    "pluralDemo": "Demo de pluralizaci\u00f3n"
+  },
+  "languages": {
+    "es": "Espa\u00f1ol",
+    "en": "Ingl\u00e9s",
+    "fr": "Franc\u00e9s"
+  }
+}

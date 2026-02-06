@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+header h1 {
+  font-size: 1.5rem;
+}
+
+.language-switcher {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.language-switcher button {
+  padding: 0.4rem 0.8rem;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.language-switcher button:hover {
+  border-color: #666;
+}
+
+.language-switcher button.active {
+  background: #333;
+  color: white;
+  border-color: #333;
+}
+
+section {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.welcome h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.welcome p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.current-lang {
+  margin-top: 0.75rem;
+  color: #444;
+}
+
+.features h2 {
+  margin-bottom: 1rem;
+}
+
+.features ul {
+  list-style: none;
+  margin-bottom: 1.5rem;
+}
+
+.features li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.features li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  color: #4caf50;
+  font-weight: bold;
+}
+
+.plural-demo {
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 1.2rem;
+}
+
+.plural-demo h3 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  color: #555;
+}
+
+.message-count {
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.plural-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.plural-controls button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: white;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: opacity 0.2s;
+}
+
+.plural-controls button:hover {
+  opacity: 0.8;
+}
+
+.plural-controls button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.count-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: #e8e8e8;
+  font-weight: bold;
+  font-size: 1.1rem;
+}

@@ -1,0 +1,8 @@
+services:
+  react-i18n:
+    build: .
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./src:/app/src
+      - ./index.html:/app/index.html
